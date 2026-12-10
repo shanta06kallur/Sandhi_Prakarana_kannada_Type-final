@@ -1,0 +1,19 @@
+# Recurrent models (RNN, LSTM, BiLSTM)
+tensorflow>=2.16
+numpy
+scikit-learn
+indic-transliteration
+
+# IndicBART and mT5
+torch
+transformers
+sentencepiece
+protobuf
+
+# Results, statistics and figures
+pandas
+scipy
+matplotlib
+
+# Notebooks
+jupyter
